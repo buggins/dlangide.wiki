@@ -13,7 +13,7 @@ DlangIDE is cross-platform D language IDE written in D using DlangUI GUI library
 * [[Building|Building-project]]
 * [[Debugging|Debugging-project]]
 
-Currently supported features:
+## Features
 
 * Can open DUB (dub.json) projects
 * Shows tree with project source files
