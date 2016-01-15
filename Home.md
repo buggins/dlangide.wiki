@@ -5,6 +5,14 @@ DlangIDE Wiki
 
 DlangIDE is cross-platform D language IDE written in D using DlangUI GUI library.
 
+* [[Installation|Installation]]
+* [[Creation of new project|New-project-creation]]
+* [[Adding new source files|Adding-new-source-files]]
+* [[Source file editor|Source-file-editor]]
+* [[Keyboard shortcuts|Keyboard-shortcuts]]
+* [[Building|Building-project]]
+* [[Debugging|Debugging-project]]
+
 Currently supported features:
 
 * Can open DUB (dub.json) projects
@@ -30,14 +38,6 @@ Source editor features:
 * D source code Go To Definition by Ctrl+G or F12 (using DCD)
 * D source code Smart Indents
 * Select word by mouse double click
-
-* [[Installation|Installation]]
-* [[Creation of new project|New-project-creation]]
-* [[Adding new source files|Adding-new-source-files]]
-* [[Source file editor|Source-file-editor]]
-* [[Keyboard shortcuts|Keyboard-shortcuts]]
-* [[Building|Building-project]]
-* [[Debugging|Debugging-project]]
 
 ## Contributing to DlangIDE project
 
