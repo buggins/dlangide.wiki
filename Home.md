@@ -29,15 +29,6 @@ Currently supported features:
 * Basic debugger support using GDB (work in progress)
 
 
-Source editor features:
-
-* D language source code syntax highlight (basic)
-* Indent / unindent text with Tab and Shift+Tab or Ctrl+\[ and Ctrl+\]
-* Toggle line or block comments by Ctrl+/ and Ctrl+Shift+/
-* D source code autocompletion by Ctrl+Space or Ctrl+Shift+G (using DCD)
-* D source code Go To Definition by Ctrl+G or F12 (using DCD)
-* D source code Smart Indents
-* Select word by mouse double click
 
 ## Contributing to DlangIDE project
 
