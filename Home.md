@@ -10,3 +10,10 @@ DlangIDE is cross-platform D language IDE written in D using DlangUI GUI library
 * Adding new source files
 * Building
 * Debugging
+
+## Contributing to DlangIDE project
+
+* Bug tracker
+* Gitter Chat
+* Hacking DlangIDE
+
