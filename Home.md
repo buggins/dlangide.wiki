@@ -14,6 +14,6 @@ DlangIDE is cross-platform D language IDE written in D using DlangUI GUI library
 ## Contributing to DlangIDE project
 
 * Bug tracker
-* Gitter Chat
-* Hacking DlangIDE
-
+* Gitter Chat: [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/buggins/dlangide?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
+* [[Hacking DlangIDE|Hacking-DlangIDE]]
+* Donations: [![PayPayl donate button](https://img.shields.io/badge/paypal-donate-yellow.svg)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=H2ADZV8S6TDHQ "Donate once-off to this project using Paypal")
