@@ -7,6 +7,7 @@ DlangIDE is cross-platform D language IDE written in D using DlangUI GUI library
 
 * [[Installation|Installation]]
 * [[Creation of new project|New-project-creation]]
+* [[Import existing project|Import-existing-project]]
 * [[Adding new source files|Adding-new-source-files]]
 * [[Source file editor|Source-file-editor]]
 * [[Keyboard shortcuts|Keyboard-shortcuts]]
